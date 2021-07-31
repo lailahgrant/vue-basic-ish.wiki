@@ -30,9 +30,13 @@ It is created by passing an `options` object into it :- this object has a variet
 - How to conditionally display elements in Vue.
 - `v-if`, `v-else`, `v-else-if`, `v-show`.
 - Check for the `truthy` of expressions.
+- How to conditionally render elements depending on `if` a condition is met or not
+- `v-show` only toggles visibility, it does not insert/remove the element from the DOM.
 
-
-
+### List rendering
+- Display lists onto webpages with Vue - use `v-for`
+- `v-for` directive allows us to loop over an array and render data from within it.
+- `v-for="detail in details" ` in an element.
 
 
 
